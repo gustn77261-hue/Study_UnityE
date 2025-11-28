@@ -307,8 +307,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0, y: 0, z: 1}
+  m_Center: {x: 0.5000141, y: 0.49999994, z: 0.000000117627366}
 --- !u!23 &355634199
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -373,13 +373,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 355634196}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.2715853, y: -0.1580092, z: 0.47741526, w: 0.8205787}
-  m_LocalPosition: {x: -1.06, y: 3.09, z: 4.4}
-  m_LocalScale: {x: 0.32505322, y: 1.3628447, z: 4.1175766}
+  m_LocalRotation: {x: 0.43150762, y: 0.42915568, z: -0.5703522, w: -0.55165666}
+  m_LocalPosition: {x: -5.65, y: 1.531, z: 6.179}
+  m_LocalScale: {x: 0.11443734, y: -2.709538, z: 0.43850046}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: -17.148, y: -32.872, z: 65.475}
+  m_LocalEulerAnglesHint: {x: 0.771, y: -434.973, z: -628.682}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
